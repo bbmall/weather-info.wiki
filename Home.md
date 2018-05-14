@@ -3,10 +3,10 @@
 ### Application runs on port 8585. To run application simple run:
 `mvn spring-boot:run`
 
-### to run integration tests use
+### To run integration tests use
 `mvn clean verify -PintegrationTests` 
 
-### Application exposes a REST endpoint:
+Application exposes a REST endpoint:
 `/weather/avg?countryCode=PL&cityName=Warsaw`
 providing example output:
 {
