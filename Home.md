@@ -7,7 +7,7 @@
 `mvn clean verify -PintegrationTests` 
 
 Application exposes a REST endpoint:
-⋅⋅⋅`/weather/avg?countryCode=PL&cityName=Warsaw`
+   `/weather/avg?countryCode=PL&cityName=Warsaw`
 ⋅⋅⋅providing example output:
 ```json
 {
