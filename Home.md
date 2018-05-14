@@ -16,4 +16,4 @@ providing example output:
     "averageTemperature": 274.74,
     "averagePressure": 966.21,
     "averageHumidity": 88.78
-}```
+}
