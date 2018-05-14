@@ -9,10 +9,11 @@
 Application exposes a REST endpoint:
 `/weather/avg?countryCode=PL&cityName=Warsaw`
 providing example output:
+```json
 {
     "cityName": "Warsaw",
     "countryCode": "PL",
     "averageTemperature": 274.74,
     "averagePressure": 966.21,
     "averageHumidity": 88.78
-}
+}```
